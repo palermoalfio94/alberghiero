@@ -1,6 +1,8 @@
-# Accoglienza turistica
+# Attività didattiche dell’istituto alberghiero
 
 Attività interattive per gli studenti dell'istituto alberghiero.
+
+Le attività sono organizzate in due sezioni: **Accoglienza turistica** e **TIC**.
 
 Sito: https://palermoalfio94.github.io/alberghiero/
 
@@ -9,10 +11,14 @@ Sito: https://palermoalfio94.github.io/alberghiero/
 - **Missione valigia** — quattro clienti, oggetti da scegliere e proposte di viaggio da completare.
 - **Parole in viaggio** — cruciverba con 15 parole e cercaparole con altre 15 parole, con schede PDF per gli studenti.
 
+## TIC
+
+- **[Operazione PC](https://palermoalfio94.github.io/alberghiero/TIC/)** — tre missioni su componenti del PC, input/output ed enigmi informatici, con punteggio massimo di 55 e attestato finale. [Istruzioni](TIC/README.md).
+
 ## Pubblicazione
 
 GitHub Pages pubblica il ramo `main` dalla cartella principale (`/`).
-La pagina iniziale è `index.html`; le attività sono in `Accoglienza/`.
+La pagina iniziale è `index.html`; le attività sono in `Accoglienza/` e `TIC/`.
 I PDF di Parole in viaggio sono in `Accoglienza/materiali-turismo/`.
 Non sono necessarie installazioni o compilazioni.
 
