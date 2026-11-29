@@ -8,7 +8,7 @@ Versione autonoma di **Operazione PC** per le attività TIC dell’istituto albe
 
 1. **Il computer smontato**: associa dieci nomi alle illustrazioni dei componenti. Massimo 20 punti.
 2. **Input o Output?**: classifica quindici dispositivi mediante trascinamento oppure pulsanti. Massimo 20 punti.
-3. **La password segreta**: risolvi cinque enigmi su stampante, software, tastiera, case e Google Documenti, quindi inserisci il codice nella cassaforte. Massimo 15 punti.
+3. **La password segreta**: risolvi cinque enigmi su stampante, software, tastiera, mouse e Google Documenti, quindi inserisci il codice nella cassaforte. Massimo 15 punti.
 
 **Punteggio massimo complessivo: 55 punti.** Le missioni si sbloccano progressivamente. Non è previsto un editor di diapositive.
 
