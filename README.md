@@ -11,6 +11,8 @@ Sito: https://palermoalfio94.github.io/alberghiero/
 
 ## Pubblicazione
 
+La sezione **TIC** è in `TIC/index.html`. **Caccia alle periferiche** (`TIC/periferiche.html`) comprende 15 dispositivi da trovare e classificare come input, output o input/output. Non contiene pulsanti per visualizzare le soluzioni.
+
 GitHub Pages pubblica il ramo `main` dalla cartella principale (`/`).
 La pagina iniziale è `index.html`; le attività sono in `Accoglienza/`.
 I PDF di Parole in viaggio sono in `Accoglienza/materiali-turismo/`.
