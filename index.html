@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#edf5f3">
-  <meta name="description" content="Attività interattive di accoglienza turistica e TIC per gli studenti dell'istituto alberghiero.">
-  <title>Alberghiero · Attività per gli studenti</title>
+  <meta name="description" content="Attività interattive di Accoglienza turistica e TIC per gli studenti dell'istituto alberghiero.">
+  <title>Istituto alberghiero · Attività per gli studenti</title>
   <style>
     * { box-sizing: border-box; }
     body { margin: 0; min-height: 100vh; padding: 56px 20px; background: linear-gradient(135deg, #edf5f3, #f4f2fc); color: #17324d; font: 17px/1.6 Arial, Helvetica, sans-serif; }
@@ -24,6 +24,8 @@
     a:hover { filter: brightness(.9); }
     a:focus-visible { outline: 3px solid #17324d; outline-offset: 4px; }
     footer { margin-top: 30px; color: #536579; font-size: 14px; }
+    .subject-title { margin: 30px 0 18px; font-size: 28px; }
+    .tic a { background: #245b50; }
     @media (max-width: 620px) { body { padding: 32px 16px; } .activities { grid-template-columns: 1fr; } }
   </style>
 </head>
@@ -31,9 +33,10 @@
   <main>
     <header>
       <p class="eyebrow">Istituto alberghiero · Spazio studenti</p>
-      <h1>Impariamo facendo</h1>
-      <p class="intro">Attività interattive di accoglienza turistica e TIC. Scegli da quale iniziare!</p>
+      <h1>Attività per gli studenti</h1>
+      <p class="intro">Esplora le attività di Accoglienza turistica e TIC. Scegli da quale iniziare!</p>
     </header>
+    <h2 class="subject-title">Accoglienza turistica</h2>
     <div class="activities">
       <article class="card">
         <span class="icon" aria-hidden="true">🧳</span>
@@ -60,9 +63,22 @@
         <a href="Accoglienza/parole-in-viaggio.html">Incrocia gli indizi</a>
       </article>
     </div>
-    <h2 style="margin-top:35px">TIC e informatica</h2>
-    <div class="activities"><article class="card suitcase"><span class="icon" aria-hidden="true">🖱️</span><h2>Caccia alle periferiche</h2><p>Trova 15 periferiche nel cercaparole e classificale come input, output o input/output.</p><a href="TIC/periferiche.html">Trova e classifica</a></article><article class="card"><span class="icon" aria-hidden="true">💻</span><h2>Spazio TIC</h2><p>La raccolta delle attività di tecnologie dell’informazione e della comunicazione.</p><a href="TIC/index.html">Apri la sezione TIC</a></article></div>
-    <footer>Attività didattiche · Prof. Alfio Palermo</footer>
+    <h2 class="subject-title">TIC · Tecnologie dell’informazione e della comunicazione</h2>
+    <div class="activities">
+      <article class="card tic">
+        <span class="icon" aria-hidden="true">💻</span>
+        <h2>Operazione PC</h2>
+        <p>Tre missioni per riconoscere i componenti del computer, distinguere input e output e aprire una cassaforte con cinque enigmi. Attestato finale e progressi salvati.</p>
+        <a href="TIC/">Entra nel laboratorio TIC</a>
+      </article>
+      <article class="card tic">
+        <span class="icon" aria-hidden="true">🖱️</span>
+        <h2>Caccia alle periferiche</h2>
+        <p>Trova 15 periferiche nel cercaparole e classifica ogni dispositivo come input, output o input/output.</p>
+        <a href="TIC/periferiche.html">Trova e classifica</a>
+      </article>
+    </div>
+    <footer>Attività didattiche di Accoglienza turistica e TIC · Prof. Alfio Palermo</footer>
   </main>
 </body>
 </html>
