@@ -11,9 +11,11 @@ Sito: https://palermoalfio94.github.io/alberghiero/
 - **Missione valigia** — quattro clienti, oggetti da scegliere e proposte di viaggio da completare.
 - **Parole in viaggio** — cruciverba con 15 parole e cercaparole con altre 15 parole, con schede PDF per gli studenti.
 
-Il ripasso di Accoglienza **Il turista: completa la frase e vero o falso** è in `Accoglienza/ripasso-turista.html`: 30 completamenti e 24 vero/falso, con salvataggio locale e stampa delle risposte. Le correzioni aperte sono valutate dal docente; non è presente un pulsante per mostrare le soluzioni.
+Il ripasso di Accoglienza **Il turista: completa la frase e vero o falso** è in `Accoglienza/ripasso-turista.html`: 30 completamenti e 24 vero/falso, con salvataggio locale e stampa delle risposte. Il vero/falso richiede solo di scegliere Vero o Falso; non è presente un pulsante per mostrare le soluzioni.
 
 ## TIC
+
+Giochi di Accoglienza per due squadre: `Accoglienza/taboo-accoglienza.html` (50 carte con tre parole vietate) e `Accoglienza/mimo-accoglienza.html` (50 azioni da mimare). Turni da 60 secondi, mazzo senza ripetizioni, punti manuali e tabellone separato nello stesso browser. Un punto per carta indovinata; passaggi e infrazioni valgono zero. Il vero/falso del ripasso richiede solo Vero/Falso, senza motivazione scritta.
 
 
 
