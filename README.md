@@ -11,7 +11,11 @@ Sito: https://palermoalfio94.github.io/alberghiero/
 - **Missione valigia** — quattro clienti, oggetti da scegliere e proposte di viaggio da completare.
 - **Parole in viaggio** — cruciverba con 15 parole e cercaparole con altre 15 parole, con schede PDF per gli studenti.
 
+Il ripasso di Accoglienza **Il turista: completa la frase e vero o falso** è in `Accoglienza/ripasso-turista.html`: 30 completamenti e 24 vero/falso, con salvataggio locale e stampa delle risposte. Le correzioni aperte sono valutate dal docente; non è presente un pulsante per mostrare le soluzioni.
+
 ## TIC
+
+
 
 - **Caccia alle periferiche** (`TIC/periferiche.html`) — cercaparole con 15 dispositivi da classificare come input, output o input/output. Nessun pulsante per mostrare le soluzioni.
 
