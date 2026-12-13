@@ -24,3 +24,17 @@
 !/TIC/index.html
 !/TIC/README.md
 !/TIC/periferiche.html
+!/TIC/catalogo-periferiche.html
+!/TIC/manuale-sbagliato.html
+!/TIC/laboratorio-dati.js
+!/TIC/laboratorio-dispositivi.js
+!/TIC/laboratorio-dispositivi.css
+!/TIC/taboo-periferiche.html
+!/TIC/taboo-periferiche-dati.js
+!/TIC/immagini-dispositivi/
+/TIC/immagini-dispositivi/*
+!/TIC/immagini-dispositivi/*.svg
+!/TIC/vendor/
+/TIC/vendor/*
+!/TIC/vendor/jspdf.umd.min.js
+!/TIC/vendor/jspdf-LICENSE.txt
