@@ -15,7 +15,7 @@ Il ripasso di Accoglienza **Il turista: completa la frase e vero o falso** è in
 
 ## TIC
 
-- **Catalogo delle periferiche** (`TIC/catalogo-periferiche.html`): 14 illustrazioni originali, nomi e funzioni mescolati, tre categorie: input, output e input/output. Le opzioni già usate sono escluse dagli altri menu e i campi mancanti sono evidenziati in rosso alla consegna. Controllo solo alla fine e download PDF delle risposte.
+- **Catalogo delle periferiche** (`TIC/catalogo-periferiche.html`): 13 illustrazioni originali, nomi e funzioni mescolati, tre categorie: input, output e input/output. Le opzioni già usate sono escluse dagli altri menu e i campi mancanti sono evidenziati in rosso alla consegna. Controllo solo alla fine e download PDF delle risposte.
 - **Taboo delle periferiche** (`TIC/taboo-periferiche.html`): 30 carte di input, output e input/output, due squadre, turni da 60 secondi.
 
 Il catalogo salva localmente le risposte; il PDF è generato nel browser con jsPDF, distribuito con la sua licenza in `TIC/vendor/`. Non contiene soluzioni non scelte dallo studente e non viene inviato automaticamente al docente. Nessun contenuto sui componenti interni dell'unità centrale.
