@@ -37,3 +37,5 @@ Non sono necessarie installazioni o compilazioni.
 
 Per aggiornare il sito, modificare i file HTML, effettuare un commit e inviarlo al ramo `main`.
 Il file `.gitignore` esclude gli altri documenti scolastici dalla pubblicazione.
+
+- **La nostra struttura ricettiva** (`Accoglienza/progetto-struttura.html`): quaderno di progetto in 10 fasi dalle slide 21–34, salvataggio locale, esportazione/importazione JSON con disegni, riepilogo e stampa PDF. Nessun invio al docente.

@@ -37,3 +37,7 @@
 /TIC/vendor/*
 !/TIC/vendor/jspdf.umd.min.js
 !/TIC/vendor/jspdf-LICENSE.txt
+
+!/Accoglienza/progetto-struttura.html
+!/Accoglienza/progetto-struttura.css
+!/Accoglienza/progetto-struttura.js
